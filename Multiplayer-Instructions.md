@@ -240,7 +240,7 @@ level-type=DEFAULT
 
 # Island Creation for players: 
 
-On multiplayer servers you may need to create separate islands for players. Use the following commands (or setup a command block) to get started:
+On multiplayer servers, you may need to create separate islands for players. Use the following commands (or set up a command block) to get started:
 
 
 `/topography spawn [player]` - Teleports the player to world spawn.
@@ -251,9 +251,9 @@ On multiplayer servers you may need to create separate islands for players. Use 
 
 `/topography island new [player]` - Generates the player a new island, and teleports them to it.
 
-`/topography island set [player] x z` - Sets the provided coordinates as the players island and teleports them to it.
+`/topography island set [player] x z` - Sets the provided coordinates as the player's island and teleports them to it.
 
-`/topography island info [player]` - Gets the coordinates of the players island.
+`/topography island info [player]` - Gets the coordinates of the player's island.
 
 `/topography island invite`
 
@@ -266,12 +266,20 @@ You may want to team up with other players to share your advancement progress. T
 
 `/together invite <player>`
 
+or
+
+`/togetherforever invite <player>`
+
+or
+
+`/tofo invite <player>`
+
 
 # Prestige Settings:
 
-Prestige is a new system in SkyFactory. This allows you to enable a progression system where each player can gain prestige points to unlock items and mods. Prestige is per player and not shared. Servers and Single Player do not share prestige so any progress you make on Single Player does not transfer to a server. To enable prestige you will have to enable the setting in the “prestige.cfg” file to “true”. Keep in mind, certain unlocks one player have may still be accessible by another player and in most situations this is okay. Keep in mind, forcing prestige enabled may cause some issues and should be used only as a last resort. 
+Prestige is a new system in SkyFactory. This allows you to enable a progression system where each player can gain prestige points to unlock items and mods. Prestige is per player and not shared. Servers and Single Player do not share prestige so any progress you make on Single Player does not transfer to a server. To enable prestige you will have to enable the setting in the “prestige.cfg” file to “true”. Also, you must redo this configuration change every time you update your server! Keep in mind, certain unlocks one player have may still be accessible by another player and in most situations this is okay. Keep in mind, forcing prestige enabled may cause some issues and should be used only as a last resort. 
 
-_Note: When all players have voted to close the parabox loop, the server will have to restart. Please make sure to have something in place to work with this system. _
+_Note: When all players have voted to close the Parabox loop, the server will have to restart. Please make sure to have something in place to work with this system. _
 
 
 **Prestige on:**
