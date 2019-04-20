@@ -4,7 +4,7 @@ SkyFactory 4 has a ton of great features that translate into multiplayer. There 
 
 # World Types:
 
-SkyFactory 4 features 30+ world types. Each world type has a unique challenge or environment. To set your server to one of these world types, include the following information into your “server.properties” file before starting up. For world images and descriptions, refer to the modpack world creation screen in your client.
+SkyFactory 4 features 30+ world types. Each world type has a unique challenge or environment. To set your server to one of these world types, include the following information into your `server.properties` file before starting up. For world images and descriptions, refer to the modpack world creation screen in your client.
 
 ## Sky Factory 4 Classic:
 ```
@@ -277,7 +277,7 @@ or
 
 # Prestige Settings:
 
-Prestige is a new system in SkyFactory. This allows you to enable a progression system where each player can gain prestige points to unlock items and mods. Prestige is per player and not shared. Servers and Single Player do not share prestige so any progress you make on Single Player does not transfer to a server. To enable prestige you will have to enable the setting in the “prestige.cfg” file to “true”. Also, you must redo this configuration change every time you update your server! Keep in mind, certain unlocks one player have may still be accessible by another player and in most situations this is okay. Keep in mind, forcing prestige enabled may cause some issues and should be used only as a last resort. 
+Prestige is a new system in SkyFactory. This allows you to enable a progression system where each player can gain prestige points to unlock items and mods. Prestige is per player and not shared. Servers and Single Player do not share prestige so any progress you make on Single Player does not transfer to a server. To enable prestige you will have to enable the setting in the `prestige.cfg` file to `true`. Also, you must redo this configuration change every time you update your server! Keep in mind, certain unlocks one player have may still be accessible by another player and in most situations this is okay. Keep in mind, forcing prestige enabled may cause some issues and should be used only as a last resort. 
 
 _Note: When all players have voted to close the Parabox loop, the server will have to restart. Please make sure to have something in place to work with this system. _
 
