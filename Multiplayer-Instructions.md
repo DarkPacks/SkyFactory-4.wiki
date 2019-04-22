@@ -272,7 +272,7 @@ or
 
 or
 
-`/tofo invite <player>`
+`/tofe invite <player>`
 
 
 # Prestige Settings:
