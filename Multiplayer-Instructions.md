@@ -284,13 +284,13 @@ _Note: When all players have voted to close the Parabox loop, the server will ha
 
 **Prestige on:**
 ```
-    # What is the default value for prestige? [default: true]
+    # What is the default value for prestige?
     B:"Prestige Enabled Default"=true
 ```
 
 **Prestige off:**
 ```
-    # What is the default value for prestige? [default: true]
+    # What is the default value for prestige?
     B:"Prestige Enabled Default"=false
 ```
 
