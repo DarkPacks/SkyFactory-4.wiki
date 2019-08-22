@@ -12,6 +12,18 @@ generator-settings={"Topography-Preset":"Sky Factory 4"}
 level-type=DEFAULT
 ```
 
+## Cave Dimension:
+```
+generator-settings={"Topography-Preset":"Cave Dimension"}
+level-type=DEFAULT
+```
+
+## Sky Crash Factory Landing:
+```
+generator-settings={"Topography-Preset":"Sky Crash Factory Landing"}
+level-type=DEFAULT
+```
+
 ## Skygrid:
 ```
 generator-settings={"Topography-Preset":"Skygrid"}
